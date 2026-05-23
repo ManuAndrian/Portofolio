@@ -1,0 +1,10 @@
+.nav-active {
+  color: red;
+  font-weight: bold;
+ 
+}
+
+.nav-active:hover{
+     text-decoration: underline;
+    color: red;
+}

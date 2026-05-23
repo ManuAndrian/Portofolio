@@ -1,0 +1,37 @@
+
+.logo {
+    margin-top: -10px;
+    margin-left: 120px;
+}
+
+.navbar {
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 40%;
+    height: 100px;
+    color: white;
+   
+}
+
+.navbar li{
+ text-decoration: none;
+ }
+
+.nav-links{
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    justify-self: auto;
+    font-size: 1rem;
+}
+
+a {
+    color: white;
+}
+
+.nav-links li:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    color: aliceblue;
+    text-shadow: 0 10px 12px 8px 0;
+}
