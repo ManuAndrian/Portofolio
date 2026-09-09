@@ -1,16 +1,37 @@
-import "../styles/components/navbar.css"
+import "../styles/components/navbar.css";
+
+const navItems = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
+];
 
 export default function Navbar() {
+  const handleClick = (e, href) => {
+    e.preventDefault();
+    const target = document.querySelector(href);
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
+
   return (
     <nav className="navbar">
-      <div className="logo"><h2 >My Portofolio</h2></div>
+      <div className="logo">
+        <h2>My Portofolio</h2>
+      </div>
       <div className="nav-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Projects</a></li>
-        <li><a href="#">Contact</a></li>
-        </div>
+        <ul>
+          {navItems.map((item) => (
+            <li key={item.href}>
+              <a href={item.href} onClick={(e) => handleClick(e, item.href)}>
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
     </nav>
   );
 }
-

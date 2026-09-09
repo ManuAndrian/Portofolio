@@ -2,6 +2,7 @@ import { useState } from "react";
 import Navbar from "../components/Navbar";
 import Icon from "../components/Icon";
 import "../styles/pages/Home.css";
+import "../styles/pages/Enhancements.css";
 import { useEffect } from "react";
 
 export default function Home() {
@@ -24,7 +25,7 @@ export default function Home() {
       <Navbar />
 
       {/* Hero */}
-      <section className="hero">
+      <section id="home" className="hero">
         <div className="hero-text">
           <p className="greeting">Hello<span className="dot">.</span></p>
           <p className="hero-name">I'm <strong>Manuelo</strong></p>
@@ -56,7 +57,7 @@ export default function Home() {
       </ul>
 
       {/* About */}
-      <section className="about-section reveal">
+      <section id="about" className="about-section reveal">
         <div className="about-grid">
 
           <div className="skills-col">
@@ -197,7 +198,7 @@ export default function Home() {
 
 
           {/* Projects */}
-    <section className="projects-section reveal">
+    <section id="projects" className="projects-section reveal">
 
       <h2 className="section-title">
         My <span>Projects</span>
@@ -234,7 +235,7 @@ export default function Home() {
 </section>
 
               {/* Contact */}
-        <section className="contact-section reveal">
+        <section id="contact" className="contact-section reveal">
           <div className="contact-grid">
 
             <div className="contact-info">
